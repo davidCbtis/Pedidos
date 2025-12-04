@@ -1,0 +1,27 @@
+# Proyecto: Sistema de Información de Pedidos de Ventas (Resumen)
+Aplicación web en PHP que gestiona pedidos de ventas usando MySQL. Incluye autenticación por
+roles (Administrador, Vendedor y Cliente), validaciones en cliente y servidor, sesiones seguras y uso
+de `password_hash`.
+## Funcionalidades principales
+- **Login** con validación y control de roles.
+- **Administración de usuarios, clientes, productos y vendedores** (según permisos).
+- **Gestión de pedidos**: crear, listar, ver y editar (según rol).
+- **Vendedor**: crea pedidos y administra sus clientes.
+- **Cliente**: sólo consulta sus pedidos.
+- **Administrador**: acceso total.
+## Reglas y requisitos
+- PHP puro sin AJAX.
+- Validaciones en JavaScript y PHP.
+- Menú dinámico según rol.
+- Conexión segura con *prepared statements*.
+- Contraseñas encriptadas.
+- Estructura organizada en carpetas (ventas, clientes, productos, usuarios, includes, archivos).
+## Base de datos
+Incluye tablas para clientes, vendedores, productos, pedidos, incluye y compañías de envío.
+Se agregaron campos: `created_by`, `fecha_creacion`, `hora_creacion`.
+## Entregables
+- Código fuente en ZIP
+- BD en SQL
+- URL en hosting gratuito
+- README
+- Video demostrativ
